@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* ─── Champ input style admin ──────────────────────────────── */
+.admin-input {
+  width: 100%;
+  background: rgb(15 23 42 / 0.8);
+  border: 1px solid rgb(51 65 85);
+  color: white;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  transition: border-color 0.2s, background 0.2s;
+  outline: none;
+}
+
+.admin-input::placeholder {
+  color: rgb(100 116 139);
+}
+
+.admin-input:focus {
+  border-color: rgb(124 58 237);
+  background: rgb(15 23 42);
+}
+
+/* ─── Animation bounce-in ──────────────────────────────────── */
+@keyframes bounce-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.85) translateY(20px);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.03) translateY(-4px);
+  }
+  100% {
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-bounce-in {
+  animation: bounce-in 0.5s ease-out forwards;
+}
+
+/* ─── Scrollbar sombre ─────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(15 23 42);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(51 65 85);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(100 116 139);
+}
